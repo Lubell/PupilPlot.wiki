@@ -2,9 +2,9 @@
 
 The file menu contains the functions that enable:
 - Loading
-    * New Files (SMI TOBII)
-    * Already Imported Files
-- Clear All
-- Save Settings
-- View Log
-- Quit.html
+    * [New Files (SMI TOBII)](NewFiles)
+    * [Already Imported Files] (AlreadyImportedFiles)
+- [Clear All] (clearAll)
+- [Save Settings] (saveSettings)
+- [View Log] (viewLog)
+- [Quit] (quit)
