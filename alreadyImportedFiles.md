@@ -4,4 +4,5 @@ Use this menu option to [Load](Load) already imported files.
 The status of the loading process will be printed in the MATLAB command window and the Graph: title will change to reflect this as well.
 
 After successful file loading the [Preprocess Menu](preprocessMenu) menu will be enabled
+
 Return to [PupilPlot](Home)
