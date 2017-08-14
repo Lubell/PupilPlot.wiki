@@ -3,7 +3,7 @@ Welcome to the PupilPlot wiki!
 ![pupilPlotWelcome](https://raw.githubusercontent.com/Lubell/PupilPlot/master/Functions/GUI/HelpGui/pupilplot%20documentation/Pages/welcomePupilPlot.png)
 
 Explanation of Menus in PupilPlot GUI:
-* [File Menu](https://github.com/Lubell/PupilPlot.wiki.git)
+* [File Menu](https://github.com/Lubell/PupilPlot/wiki/File-Menu)
   - [Load](https://github.com/Lubell/PupilPlot/blob/master/Functions/GUI/HelpGui/pupilplot%20documentation/Pages/Load.html)
     + [New files](https://github.com/Lubell/PupilPlot/blob/master/Functions/GUI/HelpGui/pupilplot%20documentation/Pages/New%20Files.html)
     + [Already imported files](https://github.com/Lubell/PupilPlot/blob/master/Functions/GUI/HelpGui/pupilplot%20documentation/Pages/Already%20Imported%20Files.html)
