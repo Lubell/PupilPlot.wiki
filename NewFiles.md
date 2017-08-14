@@ -8,7 +8,7 @@ File types supported:
 * Tobii .tsv files
 
 Steps:
-1) After selecting the "New eye tracking files" option under the [Load](Load.html) menu, a selection pop-up window will open.
+1) After selecting the "New eye tracking files" option under the [Load](Load) menu, a selection pop-up window will open.
 2) Navigate to the folder that contains the raw/new files and select all the files you want to import using shift.*
 3) After selecting the files for import, another selection pop-up window will open.  This pop-up is used to select a directory (or make a new one) that will hold the imported files and be the main working directory for the rest of the [Analysis Menu](Analysis Menu.html) and preprocessing.**
 3) The status of the import will be shown in the MATLAB command window and the Graph: title will change to reflect this as well.
