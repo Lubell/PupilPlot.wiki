@@ -6,4 +6,4 @@ After clicking this option a select file window will open in the current working
 After a preprocessing file has been selected it will be loaded and imported into [PupilPlot](Home).  
 The parameters contained within the loaded preprocessing file can then either be examined by opening the [Set PreProc Options](setPreProcOptions) window or by opening the log: [File Menu](FileMenu)> [View Log](viewLog).
 
-Return to [PupilPlot](Home) or [Preproccessing Menu](preprocessingMenu)
+Return to [PupilPlot](Home) or [Preproccessing Menu](preprocessMenu)
