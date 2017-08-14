@@ -1,8 +1,8 @@
-Welcome to the PupilPlot wiki!
+# Welcome to the PupilPlot wiki!
 
 ![pupilPlotWelcome](https://raw.githubusercontent.com/Lubell/PupilPlot/master/Functions/GUI/HelpGui/pupilplot%20documentation/Pages/welcomePupilPlot.png)
 
-Explanation of Menus in PupilPlot GUI:
+## Explanation of Menus in PupilPlot GUI:
 * [File Menu](FileMenu)
   - [Load](Load)
     + [New files](NewFiles)
@@ -25,6 +25,6 @@ Explanation of Menus in PupilPlot GUI:
   - [Plot Type](plotType)
   - [Save Current Plot](saveCurrentPlot)
   - [Plot in new Window](plotInNewWindow)
-* Help
+## Help
   - [About](about)
   - [Simple Walk Through](simpleWalkThrough)
