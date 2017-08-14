@@ -7,5 +7,5 @@ By clicking the [Preprocess Menu](preprocessMenu) option, the user begins the pr
   * A matrix that contains all the averaged subject data subject x time x condition
   * Other housekeeping tools
 
-Check the [References](reference) page for more info.
+Check the [References](references) page for more info.
 Return to [PupilPlot](Home)
