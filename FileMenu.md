@@ -1,7 +1,7 @@
 # File Menu
 
 The file menu contains the functions that enable:
-- Loading
+- [Loading](Load)
     * [New Files (SMI TOBII)](NewFiles)
     * [Already Imported Files](AlreadyImportedFiles)
 - [Clear All](clearAll)
