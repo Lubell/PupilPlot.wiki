@@ -5,7 +5,7 @@ Welcome to the PupilPlot wiki!
 Explanation of Menus in PupilPlot GUI:
 * [File Menu](File Menu)
   - [Load](Load)
-    + [New files](New Files)
+    + [New files](NewFiles)
     + [Already imported files](alreadyImportedFiles)
   - [Clear All](clearAll)
   - [Save Settings](saveSettings)
